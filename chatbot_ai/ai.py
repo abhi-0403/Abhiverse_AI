@@ -1,7 +1,7 @@
 from langchain_ollama import ChatOllama
 
 llm = ChatOllama(
-    model="MINIMAX_MODEL"
+    model="minimax-m3:cloud"
 )
 
 

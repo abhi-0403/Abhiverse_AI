@@ -116,3 +116,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+
+# LLM Settings
+OLLAMA_MODEL = "minimax-m3:cloud"
+OLLAMA_TEMPERATURE = 0.2
